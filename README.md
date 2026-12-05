@@ -12,5 +12,7 @@ Topics Covered :
 👉 Commit & Push
 <br>
 👉 Branching
+<br>
 👉 Pull Requests
+<br>
 👉 Version Control
